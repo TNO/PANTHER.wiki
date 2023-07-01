@@ -9,5 +9,8 @@ Main assumptions:
 * compartments can have different widths
 * compartments experience a uniform pressure and/or temperature change
 * vertical diffusion of pressure and temperature to the seal and base can be accounted for
+* aseismic fault slip
 * stochastic framework
 * parallelized
+
+Contributors: Loes Buijze, Pablo Ampuero
