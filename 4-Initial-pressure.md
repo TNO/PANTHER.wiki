@@ -59,9 +59,13 @@ The pressure in the fault must also be specified. For variable pressures on eith
 - min: take the minimum of the pressure gradients on either side of the fault
 - max: take the maximum of the pressure gradients on either side of the fault
 - mean: take the mean of the pressure gradients on either side of the fault
+- FW: take the footwall pressure gradient
+- HW: take the hanging wall gradient
 - min_water: take the minimum of the water pressure gradient on either side of the fault
 - max_water: take the maximum of the water pressure gradient on either side of the fault
 - mean_water: take the mean of the water pressure gradient on either side of the fault 
+- FW_water: take the footwall water gradient
+- HW_water: take the hanging wall water gradient
 In case p_grad == p_grad_res, min and min_water, max and max_water, etc will be the same
 
 
