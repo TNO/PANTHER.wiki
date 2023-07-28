@@ -44,12 +44,13 @@ In case the reservoir compartments are offset, and a non-zero p_over is prescrib
 ![image](https://github.com/TNO/PANTHER/assets/28303421/a33035e7-412b-4097-ad3e-be7f75a88893) <br />
 _Figure 4 Example of water pressure gradients in two offset reservoir compartments, for a non-zero overpressure. Solid blue line: water pressure gradient in the HW block. Dashed dark blue line: water pressure gradient in the FW block_
 
-## **Water pressure gradient and reservoir pressure gradient for offset reservoir compartments (p_mode)**
+## **Water pressure gradient and reservoir pressure gradient for offset reservoir compartments (p_res_mode)**
+Default: 'same' (opt: 'different')
 
-The reservoir fluid - water contacts are variable across the fault, as it is assumed that the reservoir fluid occupies to full reservoir formation. This leads to different reservoir pressures on either side of the fault. 
+The reservoir fluid - water contacts are variable across the fault, as it is assumed that the reservoir fluid occupies to full reservoir formation. This can lead to different reservoir pressures on either side of the fault. With p_res_mode the reservoir fluid - water contact can be specified, where 'same' sets the base of both the HW and FW reservoir fluid columns to the lowermost reservoir position. This effectively means that the reservoir fluid pressure continues into the top part of the seal on one of the sides of the fault, see example in Figure 5. p_res_mode = 'different' places the base of the reservoir pressure column at the base of the FW and HW, which may be at different depths across the faults and hence leads to a different reservoir pressure on either side of the fault. <br />
 
-![image](https://github.com/TNO/PANTHER/assets/28303421/f0839357-b6db-4159-9662-c9a0177e85bf) <br />
-_Figure 5 Example of water pressure gradients in two offset reservoir compartments, for a non-zero overpressure and different reservoir pressure gradients. Solid blue line: water pressure gradient in the HW block. Dashed line: pressure gradient in the FW block. Dotted lines: water pressure gradient in the reservoir_
+![image](https://github.com/TNO/PANTHER/assets/28303421/c4e477cc-e475-4505-92f6-cbcda50db276) <br />
+_Figure 5 Example of water pressure gradients in two offset reservoir compartments, for a non-zero overpressure and different reservoir pressure gradients. Solid blue line: water pressure gradient in the HW block. Dashed line: pressure gradient in the FW block. Dotted lines: water pressure gradient in the reservoir. Left: p_mode_res = 'same', right: p_mode_res = 'different'_
 
 ## **Fault pressure modes (p_fault)**
 Default: min
@@ -58,11 +59,10 @@ The pressure in the fault must also be specified. For variable pressures on eith
 - min: take the minimum of the pressure gradients on either side of the fault
 - max: take the maximum of the pressure gradients on either side of the fault
 - mean: take the mean of the pressure gradients on either side of the fault
-- 
 - min_water: take the minimum of the water pressure gradient on either side of the fault
 - max_water: take the maximum of the water pressure gradient on either side of the fault
 - mean_water: take the mean of the water pressure gradient on either side of the fault 
-In case p_grad == p_grad_res, min and min_water will be the same
+In case p_grad == p_grad_res, min and min_water, max and max_water, etc will be the same
 
 
 
