@@ -53,7 +53,7 @@ The reservoir fluid - water contacts are variable across the fault, as it is ass
 _Figure 5 Example of water pressure gradients in two offset reservoir compartments, for a non-zero overpressure and different reservoir pressure gradients. Solid blue line: water pressure gradient in the HW block. Dashed line: pressure gradient in the FW block. Dotted lines: water pressure gradient in the reservoir. Left: p_mode_res = 'same', right: p_mode_res = 'different'_
 
 ## **Fault pressure modes (p_fault)**
-Default: min
+Default: min (opt: max, mean, min_water, max_water, mean_water)
 
 The pressure in the fault must also be specified. For variable pressures on either side of the fault, as is the case for offset reservoir compartments in combination with overpressure and/or different reservoir pressure gradients, this is non-trivial. Fault pressures may depend on fault zone lithology for example, with more clay-rich faults tending to have a higher capillary pressure and a higher water saturation, versus more sandy faults with larger grains having a lower capillary pressure, and can be largely gas-filled, in case gas is the reservoir fluid. Various pressure modes can be specified on how to set the fault pressure, depending on the water and reservoir pressures in the footwall and hanging wall. 
 - min: take the minimum of the pressure gradients on either side of the fault
