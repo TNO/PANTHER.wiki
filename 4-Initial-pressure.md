@@ -8,7 +8,7 @@ In PANTHER the initial pore pressure needs to be prescribed in the reservoir, se
 Default: 10.5 MPa/km <br />
 
 Gradient used to set the initial hydrostatic pressure. See [Figure 1](https://github.com/TNO/PANTHER/assets/28303421/72beb3d4-24d4-41dd-8db0-e4b2da467550) <br />
-p(z) = [p_grad](#hydrostatic-pressure-gradient-p-grad) * z + [p_offset](https://github.com/TNO/PANTHER/wiki/4-Initial-pressure/_edit#offset-of-hydrostatic-pressure-gradient-p_offset) <br />
+p(z) = [p_grad](#hydrostatic-pressure-gradient-p-grad) * z + [p_offset](https://github.com/TNO/PANTHER/wiki/4-Initial-pressure/#offset-of-hydrostatic-pressure-gradient-p_offset) <br />
 
 
 ![image](https://github.com/TNO/PANTHER/assets/28303421/72beb3d4-24d4-41dd-8db0-e4b2da467550) <br />
